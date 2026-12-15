@@ -1,0 +1,462 @@
+cluster	supercluster	ncells
+C0	Miscellaneous	105
+C1	Miscellaneous	2474
+C2	Miscellaneous	671
+C3	Miscellaneous	503
+C4	Microglia	745
+C5	Microglia	777
+C6	Microglia	2485
+C7	Microglia	34829
+C8	Microglia	7750
+C9	Microglia	5165
+C10	Microglia	16707
+C11	Microglia	20036
+C12	Microglia	3344
+C13	Unlabelled	73
+C14	Vascular	748
+C15	Vascular	2746
+C16	Vascular	1046
+C17	Vascular	101
+C18	Vascular	451
+C19	Vascular	229
+C20	Vascular	845
+C21	Vascular	1753
+C22	Vascular	1856
+C23	Vascular	84
+C24	Unlabelled	279
+C25	Fibroblast	709
+C26	Fibroblast	1340
+C27	Fibroblast	2056
+C28	Fibroblast	3767
+C29	Unlabelled	63
+C30	Fibroblast	283
+C31	Fibroblast	659
+C32	Oligodendrocyte precursor	929
+C33	Oligodendrocyte precursor	48139
+C34	Oligodendrocyte precursor	31058
+C35	Oligodendrocyte precursor	23965
+C36	Oligodendrocyte precursor	1643
+C37	Committed oligodendrocyte precursor	796
+C38	Committed oligodendrocyte precursor	779
+C39	Committed oligodendrocyte precursor	178
+C40	Oligodendrocyte	4913
+C41	Committed oligodendrocyte precursor	1310
+C42	Committed oligodendrocyte precursor	1170
+C43	Committed oligodendrocyte precursor	417
+C44	Oligodendrocyte	101039
+C45	Oligodendrocyte	109325
+C46	Oligodendrocyte	60616
+C47	Oligodendrocyte	124837
+C48	Oligodendrocyte	2190
+C49	Oligodendrocyte	84282
+C50	Oligodendrocyte	3044
+C51	Bergmann glia	8041
+C52	Astrocyte	25484
+C53	Astrocyte	4803
+C54	Astrocyte	24168
+C55	Astrocyte	3576
+C56	Astrocyte	1672
+C57	Astrocyte	6925
+C58	Astrocyte	8021
+C59	Astrocyte	4062
+C60	Astrocyte	25366
+C61	Astrocyte	13621
+C62	Astrocyte	24821
+C63	Astrocyte	11325
+C64	Astrocyte	1181
+C65	Ependymal	88
+C66	Ependymal	445
+C67	Ependymal	651
+C68	Ependymal	459
+C69	Ependymal	724
+C70	Ependymal	310
+C71	Ependymal	476
+C72	Ependymal	1027
+C73	Ependymal	907
+C74	Ependymal	795
+C75	Committed oligodendrocyte precursor	70
+C76	Unlabelled	101
+C77	Unlabelled	1659
+C78	Unlabelled	2653
+C79	Unlabelled	383
+C80	Unlabelled	1347
+C81	Unlabelled	1375
+C82	Unlabelled	171
+C83	Deep-layer near-projecting	476
+C84	Deep-layer corticothalamic and 6b	4474
+C85	Deep-layer near-projecting	514
+C86	Deep-layer near-projecting	1508
+C87	Deep-layer near-projecting	1203
+C88	Deep-layer near-projecting	1548
+C89	Deep-layer near-projecting	1405
+C90	Deep-layer near-projecting	1804
+C91	Deep-layer near-projecting	1523
+C92	Unlabelled	2119
+C93	Deep-layer near-projecting	2217
+C94	Deep-layer near-projecting	2547
+C95	Deep-layer near-projecting	1307
+C96	Deep-layer near-projecting	685
+C97	Deep-layer corticothalamic and 6b	287
+C98	Deep-layer corticothalamic and 6b	4953
+C99	Deep-layer corticothalamic and 6b	4421
+C100	Deep-layer corticothalamic and 6b	4900
+C101	Deep-layer corticothalamic and 6b	2972
+C102	Deep-layer corticothalamic and 6b	1920
+C103	Deep-layer corticothalamic and 6b	1268
+C104	Deep-layer corticothalamic and 6b	1973
+C105	Deep-layer corticothalamic and 6b	4269
+C106	Deep-layer corticothalamic and 6b	9905
+C107	Unlabelled	998
+C108	Deep-layer corticothalamic and 6b	9206
+C109	Deep-layer corticothalamic and 6b	10646
+C110	Deep-layer corticothalamic and 6b	8324
+C111	Deep-layer corticothalamic and 6b	1546
+C112	Deep-layer corticothalamic and 6b	6334
+C113	Miscellaneous	630
+C114	Miscellaneous	915
+C115	Unlabelled	140
+C116	Miscellaneous	1341
+C117	Miscellaneous	2655
+C118	Miscellaneous	109
+C119	Hippocampal CA1-3	6827
+C120	Upper-layer intratelencephalic	21417
+C121	Upper-layer intratelencephalic	36308
+C122	Upper-layer intratelencephalic	29434
+C123	Upper-layer intratelencephalic	55595
+C124	Upper-layer intratelencephalic	28224
+C125	Upper-layer intratelencephalic	13397
+C126	Upper-layer intratelencephalic	36970
+C127	Upper-layer intratelencephalic	10430
+C128	Upper-layer intratelencephalic	10650
+C129	Upper-layer intratelencephalic	46343
+C130	Upper-layer intratelencephalic	25496
+C131	Upper-layer intratelencephalic	22050
+C132	Miscellaneous	492
+C133	Unlabelled	20086
+C134	Upper-layer intratelencephalic	12095
+C135	Upper-layer intratelencephalic	28248
+C136	Deep-layer intratelencephalic	152
+C137	Deep-layer intratelencephalic	17737
+C138	Upper-layer intratelencephalic	58263
+C139	Deep-layer intratelencephalic	24657
+C140	Deep-layer intratelencephalic	12455
+C141	Deep-layer intratelencephalic	9992
+C142	Deep-layer intratelencephalic	14326
+C143	Deep-layer intratelencephalic	13468
+C144	Deep-layer intratelencephalic	27079
+C145	Deep-layer intratelencephalic	4953
+C146	Deep-layer intratelencephalic	5654
+C147	Deep-layer intratelencephalic	13265
+C148	Deep-layer intratelencephalic	16196
+C149	Deep-layer intratelencephalic	31428
+C150	Deep-layer intratelencephalic	12307
+C151	Deep-layer intratelencephalic	18750
+C152	Deep-layer intratelencephalic	6048
+C153	Amygdala excitatory	2227
+C154	Amygdala excitatory	7970
+C155	Amygdala excitatory	11716
+C156	Amygdala excitatory	5433
+C157	Amygdala excitatory	14855
+C158	Amygdala excitatory	6409
+C159	Amygdala excitatory	2148
+C160	Amygdala excitatory	7244
+C161	Amygdala excitatory	7442
+C162	Amygdala excitatory	807
+C163	Hippocampal CA1-3	492
+C164	Miscellaneous	659
+C165	Miscellaneous	2064
+C166	Miscellaneous	944
+C167	Miscellaneous	1973
+C168	Miscellaneous	631
+C169	Hippocampal CA1-3	1582
+C170	Miscellaneous	503
+C171	Amygdala excitatory	332
+C172	Amygdala excitatory	8592
+C173	Amygdala excitatory	233
+C174	Amygdala excitatory	10364
+C175	Amygdala excitatory	8112
+C176	Miscellaneous	414
+C177	Miscellaneous	3941
+C178	Miscellaneous	691
+C179	Hippocampal CA1-3	8293
+C180	Hippocampal CA1-3	14007
+C181	Hippocampal CA1-3	6501
+C182	Hippocampal CA1-3	7341
+C183	Hippocampal CA1-3	7853
+C184	Hippocampal CA1-3	7778
+C185	Hippocampal CA1-3	561
+C186	Hippocampal CA1-3	6000
+C187	Hippocampal CA1-3	5797
+C188	Hippocampal CA1-3	1458
+C189	Hippocampal CA1-3	349
+C190	Hippocampal CA4	336
+C191	Hippocampal CA4	486
+C192	Hippocampal CA4	1635
+C193	Hippocampal CA4	1343
+C194	Unlabelled	551
+C195	Hippocampal CA4	2159
+C196	Hippocampal CA4	1360
+C197	Hippocampal CA4	2367
+C198	Hippocampal CA4	417
+C199	Hippocampal dentate gyrus	1365
+C200	Hippocampal dentate gyrus	23293
+C201	Hippocampal dentate gyrus	18996
+C202	Unlabelled	398
+C203	Hippocampal dentate gyrus	8378
+C204	Hippocampal dentate gyrus	9290
+C205	Hippocampal dentate gyrus	5813
+C206	Unlabelled	172
+C207	Medium spiny neuron	20569
+C208	Medium spiny neuron	13170
+C209	Medium spiny neuron	11410
+C210	Medium spiny neuron	10299
+C211	Medium spiny neuron	9093
+C212	Medium spiny neuron	6867
+C213	Medium spiny neuron	13450
+C214	Medium spiny neuron	14016
+C215	Medium spiny neuron	16654
+C216	Medium spiny neuron	5720
+C217	Medium spiny neuron	7260
+C218	Medium spiny neuron	6712
+C219	Medium spiny neuron	8342
+C220	Medium spiny neuron	391
+C221	Medium spiny neuron	2571
+C222	Eccentric medium spiny neuron	2826
+C223	Eccentric medium spiny neuron	2239
+C224	Eccentric medium spiny neuron	4297
+C225	Eccentric medium spiny neuron	2296
+C226	Eccentric medium spiny neuron	5927
+C227	Eccentric medium spiny neuron	359
+C228	Eccentric medium spiny neuron	3227
+C229	Eccentric medium spiny neuron	1857
+C230	Eccentric medium spiny neuron	3123
+C231	Eccentric medium spiny neuron	2372
+C232	Eccentric medium spiny neuron	3682
+C233	Eccentric medium spiny neuron	3128
+C234	Eccentric medium spiny neuron	3211
+C235	Splatter	3850
+C236	MGE interneuron	4303
+C237	Splatter	2234
+C238	Splatter	7651
+C239	MGE interneuron	6114
+C240	MGE interneuron	1327
+C241	MGE interneuron	5583
+C242	MGE interneuron	15796
+C243	MGE interneuron	16126
+C244	MGE interneuron	1172
+C245	MGE interneuron	1566
+C246	MGE interneuron	2100
+C247	MGE interneuron	1110
+C248	MGE interneuron	2535
+C249	MGE interneuron	5821
+C250	MGE interneuron	16604
+C251	MGE interneuron	16688
+C252	MGE interneuron	16079
+C253	MGE interneuron	5703
+C254	MGE interneuron	7539
+C255	MGE interneuron	3341
+C256	MGE interneuron	5526
+C257	MGE interneuron	12242
+C258	MGE interneuron	12943
+C259	MGE interneuron	17841
+C260	MGE interneuron	6212
+C261	MGE interneuron	21457
+C262	MGE interneuron	10119
+C263	MGE interneuron	6587
+C264	LAMP5-LHX6 and Chandelier	6669
+C265	LAMP5-LHX6 and Chandelier	4251
+C266	LAMP5-LHX6 and Chandelier	3566
+C267	LAMP5-LHX6 and Chandelier	1018
+C268	LAMP5-LHX6 and Chandelier	3843
+C269	LAMP5-LHX6 and Chandelier	3214
+C270	LAMP5-LHX6 and Chandelier	4751
+C271	LAMP5-LHX6 and Chandelier	4045
+C272	LAMP5-LHX6 and Chandelier	1960
+C273	LAMP5-LHX6 and Chandelier	3254
+C274	LAMP5-LHX6 and Chandelier	6373
+C275	LAMP5-LHX6 and Chandelier	2174
+C276	CGE interneuron	2080
+C277	CGE interneuron	1650
+C278	CGE interneuron	7177
+C279	CGE interneuron	7444
+C280	CGE interneuron	5106
+C281	CGE interneuron	2234
+C282	CGE interneuron	10065
+C283	CGE interneuron	10636
+C284	CGE interneuron	9109
+C285	CGE interneuron	4688
+C286	CGE interneuron	15597
+C287	CGE interneuron	18571
+C288	CGE interneuron	24831
+C289	CGE interneuron	14326
+C290	CGE interneuron	20794
+C291	CGE interneuron	12240
+C292	CGE interneuron	12439
+C293	CGE interneuron	20104
+C294	CGE interneuron	14134
+C295	CGE interneuron	4922
+C296	CGE interneuron	9524
+C297	Unlabelled	34
+C298	Cerebellar inhibitory	318
+C299	Cerebellar inhibitory	560
+C300	Cerebellar inhibitory	1194
+C301	Cerebellar inhibitory	136
+C302	Cerebellar inhibitory	248
+C303	Unlabelled	1439
+C304	Cerebellar inhibitory	719
+C305	Cerebellar inhibitory	191
+C306	Cerebellar inhibitory	6586
+C307	Cerebellar inhibitory	3020
+C308	Upper rhombic lip	920
+C309	Upper rhombic lip	373
+C310	Upper rhombic lip	33405
+C311	Upper rhombic lip	97038
+C312	Upper rhombic lip	5392
+C313	Splatter	449
+C314	Miscellaneous	42
+C315	Lower rhombic lip	267
+C316	Lower rhombic lip	1939
+C317	Lower rhombic lip	4858
+C318	Lower rhombic lip	7999
+C319	Lower rhombic lip	8164
+C320	Lower rhombic lip	27800
+C321	Lower rhombic lip	1119
+C322	Lower rhombic lip	504
+C323	Mammillary body	654
+C324	Unlabelled	3071
+C325	Unlabelled	2155
+C326	Mammillary body	1553
+C327	Mammillary body	1581
+C328	Mammillary body	2346
+C329	Mammillary body	1487
+C330	Mammillary body	1808
+C331	Mammillary body	175
+C332	Mammillary body	1061
+C333	Mammillary body	711
+C334	Splatter	1998
+C335	Splatter	993
+C336	Splatter	1263
+C337	Unlabelled	193
+C338	Unlabelled	350
+C339	Splatter	489
+C340	Splatter	547
+C341	Splatter	342
+C342	Splatter	868
+C343	Splatter	2797
+C344	Splatter	3736
+C345	Splatter	2720
+C346	Unlabelled	635
+C347	Splatter	2434
+C348	Splatter	1861
+C349	Splatter	1557
+C350	Splatter	3486
+C351	Splatter	559
+C352	Splatter	862
+C353	Splatter	852
+C354	Splatter	1441
+C355	Splatter	4371
+C356	Splatter	6063
+C357	Splatter	2674
+C358	Splatter	3175
+C359	Splatter	6660
+C360	Splatter	1215
+C361	Splatter	1067
+C362	Splatter	2288
+C363	Splatter	1482
+C364	Splatter	7200
+C365	Splatter	28081
+C366	Splatter	11033
+C367	Splatter	4065
+C368	Splatter	10857
+C369	Splatter	2975
+C370	Splatter	3622
+C371	Splatter	398
+C372	Thalamic excitatory	2593
+C373	Splatter	3543
+C374	Splatter	1666
+C375	Splatter	2762
+C376	Splatter	2573
+C377	Splatter	1964
+C378	Splatter	493
+C379	Splatter	120
+C380	Splatter	4748
+C381	Splatter	1544
+C382	Splatter	713
+C383	Splatter	4024
+C384	Splatter	3100
+C385	Splatter	1800
+C386	Unlabelled	167
+C387	Splatter	1804
+C388	Splatter	197
+C389	Splatter	759
+C390	Splatter	3366
+C391	Splatter	827
+C392	Splatter	2659
+C393	Splatter	2754
+C394	Splatter	1791
+C395	Splatter	998
+C396	Splatter	1608
+C397	Splatter	1316
+C398	Splatter	2093
+C399	Unlabelled	1007
+C400	Splatter	769
+C401	Miscellaneous	2038
+C402	Splatter	1764
+C403	Splatter	2608
+C404	Miscellaneous	1276
+C405	Amygdala excitatory	6125
+C406	Amygdala excitatory	4858
+C407	Amygdala excitatory	2370
+C408	Amygdala excitatory	45
+C409	Splatter	6395
+C410	Splatter	2511
+C411	Splatter	1665
+C412	Splatter	5062
+C413	Splatter	4634
+C414	Splatter	2915
+C415	Splatter	25816
+C416	Splatter	3344
+C417	Splatter	3885
+C418	Splatter	5390
+C419	Amygdala excitatory	2170
+C420	Splatter	922
+C421	Splatter	1417
+C422	Splatter	2976
+C423	Splatter	3114
+C424	Splatter	2384
+C425	Splatter	4253
+C426	Eccentric medium spiny neuron	1600
+C427	Medium spiny neuron	3436
+C428	Splatter	3182
+C429	Splatter	9792
+C430	Medium spiny neuron	2057
+C431	Splatter	2691
+C432	Splatter	2555
+C433	Midbrain-derived inhibitory	1351
+C434	Midbrain-derived inhibitory	8469
+C435	Midbrain-derived inhibitory	7340
+C436	Midbrain-derived inhibitory	13890
+C437	Midbrain-derived inhibitory	6147
+C438	Midbrain-derived inhibitory	11928
+C439	Midbrain-derived inhibitory	21004
+C440	Midbrain-derived inhibitory	7366
+C441	Midbrain-derived inhibitory	22931
+C442	Midbrain-derived inhibitory	7951
+C443	Midbrain-derived inhibitory	14414
+C444	Midbrain-derived inhibitory	3991
+C445	Unlabelled	134
+C446	Thalamic excitatory	15148
+C447	Unlabelled	2924
+C448	Thalamic excitatory	5500
+C449	Thalamic excitatory	3539
+C450	Thalamic excitatory	3092
+C451	Thalamic excitatory	9740
+C452	Thalamic excitatory	5044
+C453	Thalamic excitatory	5556
+C454	Thalamic excitatory	11893
+C455	Thalamic excitatory	474
+C456	Unlabelled	509
+C457	Thalamic excitatory	296
+C458	Thalamic excitatory	7494
+C459	Thalamic excitatory	4507
+C460	Thalamic excitatory	7103

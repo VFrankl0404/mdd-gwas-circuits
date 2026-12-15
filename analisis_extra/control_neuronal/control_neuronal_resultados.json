@@ -1,0 +1,117 @@
+{
+ "pan_neuronal_genes_ahba": 1215,
+ "beta_vs_neuronal_index": {
+  "rho": -0.270832538076879,
+  "p_spin": 0.20937906209379062,
+  "p_variogram": 0.44175582441755823
+ },
+ "neuronal_index_vs_regions_top": [
+  [
+   0.213,
+   "posteriorcingulate_L"
+  ],
+  [
+   0.227,
+   "parahippocampal_L"
+  ],
+  [
+   0.26,
+   "paracentral_L"
+  ],
+  [
+   0.345,
+   "paracentral_R"
+  ],
+  [
+   0.47,
+   "parstriangularis_R"
+  ],
+  [
+   0.483,
+   "parsopercularis_R"
+  ],
+  [
+   0.532,
+   "parstriangularis_L"
+  ],
+  [
+   0.55,
+   "parsopercularis_L"
+  ]
+ ],
+ "ahba_residual_neuronal": {
+  "n_q05": 12,
+  "sig": [
+   "cuneusL",
+   "lateraloccipitalL",
+   "lingualL",
+   "pericalcarineL",
+   "precuneusL",
+   "transversetemporalL",
+   "cuneusR",
+   "lateraloccipitalR",
+   "lingualR",
+   "pericalcarineR",
+   "precuneusR",
+   "transversetemporalR"
+  ],
+  "n_nominal": 15,
+  "nominal": [
+   "cuneusL",
+   "inferiorparietalL",
+   "lateraloccipitalL",
+   "lingualL",
+   "pericalcarineL",
+   "precuneusL",
+   "transversetemporalL",
+   "banksstsR",
+   "cuneusR",
+   "lateraloccipitalR",
+   "lingualR",
+   "parahippocampalR",
+   "pericalcarineR",
+   "precuneusR",
+   "transversetemporalR"
+  ],
+  "min_q": 0.012127314285714286,
+  "rho_beta_vs_primary": 0.9871359315952207,
+  "beta_vs_neuronal_index_rho": -0.2257892125052487
+ },
+ "ahba_sin_pan_neuronal": {
+  "n_q05": 11,
+  "sig": [
+   "cuneusL",
+   "lateraloccipitalL",
+   "lingualL",
+   "pericalcarineL",
+   "precuneusL",
+   "transversetemporalL",
+   "cuneusR",
+   "lateraloccipitalR",
+   "lingualR",
+   "pericalcarineR",
+   "precuneusR"
+  ],
+  "n_nominal": 15,
+  "nominal": [
+   "banksstsL",
+   "cuneusL",
+   "lateraloccipitalL",
+   "lingualL",
+   "pericalcarineL",
+   "precuneusL",
+   "transversetemporalL",
+   "banksstsR",
+   "cuneusR",
+   "lateraloccipitalR",
+   "lingualR",
+   "parahippocampalR",
+   "pericalcarineR",
+   "precuneusR",
+   "transversetemporalR"
+  ],
+  "min_q": 0.00832796,
+  "rho_beta_vs_primary": 0.9857235561323815,
+  "beta_vs_neuronal_index_rho": -0.2592663282055197
+ }
+}

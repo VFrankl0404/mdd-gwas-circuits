@@ -1,0 +1,79 @@
+{
+ "selected_18": {
+  "n_q05_63": 7,
+  "n_nominal": 12,
+  "median_z": 2.0039263922832093
+ },
+ "neuronal": {
+  "n": 30,
+  "n_q05_63": 6,
+  "n_q05_own": 5,
+  "n_nominal": 9,
+  "median_z": 1.1737034192405966,
+  "n_positive": 24,
+  "best": [
+   [
+    "C239",
+    "MGE interneuron",
+    0.0006991999616266
+   ],
+   [
+    "C449",
+    "Thalamic excitatory",
+    0.0013571014169574
+   ],
+   [
+    "C448",
+    "Thalamic excitatory",
+    0.0034969201954085
+   ],
+   [
+    "C241",
+    "MGE interneuron",
+    0.0038523078194009
+   ],
+   [
+    "C296",
+    "CGE interneuron",
+    0.004141120867933
+   ]
+  ]
+ },
+ "non_neuronal": {
+  "n": 15,
+  "n_q05_63": 0,
+  "n_q05_own": 0,
+  "n_nominal": 0,
+  "median_z": -2.359085729795272,
+  "n_positive": 2,
+  "best": [
+   [
+    "C37",
+    "Committed oligodendrocyte precursor",
+    0.3547077507830555
+   ],
+   [
+    "C32",
+    "Oligodendrocyte precursor",
+    0.4852483122405329
+   ],
+   [
+    "C52",
+    "Astrocyte",
+    0.560390819032007
+   ],
+   [
+    "C59",
+    "Astrocyte",
+    0.6051795218360208
+   ],
+   [
+    "C55",
+    "Astrocyte",
+    0.790649326196197
+   ]
+  ]
+ },
+ "selected_vs_neuronal_z_mwu_p": 0.0017047396431852922,
+ "selected_vs_neuronal_nominal_fisher_p": 0.014451855575992345
+}
