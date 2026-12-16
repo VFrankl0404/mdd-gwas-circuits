@@ -139,3 +139,7 @@ Code: MIT (`LICENSE`). Derived data and figures: see `LICENSE-DATA.md` (CC BY 4.
 ## Citation
 
 Please cite the article (reference to be added on publication) and this repository (`CITATION.cff`), together with the original data sources.
+
+## Figures v2
+
+The figures were redrawn (`analisis_extra/figuras_v2/f09_cerebros.py` renders the cortical views; `f09_figuras_v2.py` builds the figures). Figure 1: Manhattan plot of 461 clusters and S-LDSC strip plot (selected vs non-selected clusters); Figure 2: regional map and scatter plots; Figure 3: 30 cell classes. Supplementary Figures 1-2 are in `figuras/suplemento`. The former synthesis figure (Figure 4) was removed. The older scripts in `analisis_extra/figuras_codigo` correspond to the previous figure set.

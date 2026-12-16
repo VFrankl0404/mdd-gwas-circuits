@@ -1,0 +1,19 @@
+cluster,class,tau_x1e9,se_x1e9,ci95_low,ci95_high,coef_z,Coefficient_P_value
+C451,Thalamic excitatory,1.885,0.5837,0.7412,3.029,3.23,0.0006196
+C252,MGE interneuron,1.771,0.6266,0.5425,2.999,2.826,0.002358
+C406,Amygdala excitatory,1.135,0.6163,-0.07251,2.344,1.842,0.03271
+C460,Thalamic excitatory,1.441,0.6386,0.1896,2.693,2.257,0.01201
+C221,Medium spiny neuron,0.8853,0.5898,-0.2708,2.041,1.501,0.06669
+C231,Eccentric medium spiny neuron,0.9686,0.6451,-0.2957,2.233,1.502,0.06661
+C245,MGE interneuron,1.525,0.6267,0.2971,2.754,2.434,0.007466
+C242,MGE interneuron,1.679,0.6173,0.4691,2.889,2.72,0.003264
+C254,MGE interneuron,0.7524,0.663,-0.5471,2.052,1.135,0.1282
+C222,Eccentric medium spiny neuron,0.8661,0.625,-0.3589,2.091,1.386,0.08291
+C147,Deep-layer intratelencephalic,1.411,0.664,0.11,2.713,2.126,0.01677
+C216,Medium spiny neuron,0.9076,0.6264,-0.3201,2.135,1.449,0.07368
+C212,Medium spiny neuron,0.3288,0.6354,-0.9166,1.574,0.5175,0.3024
+C217,Medium spiny neuron,1.087,0.6186,-0.1258,2.299,1.757,0.03949
+C146,Deep-layer intratelencephalic,1.521,0.573,0.3977,2.644,2.654,0.003976
+C136,Deep-layer intratelencephalic,2.166,0.6767,0.8396,3.492,3.201,0.0006852
+C249,MGE interneuron,1.735,0.5975,0.5641,2.906,2.904,0.001842
+C403,Splatter,1.18,0.6269,-0.04878,2.409,1.882,0.02991
